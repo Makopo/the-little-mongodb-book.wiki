@@ -4,13 +4,11 @@
 
 ## 最新版の配布場所
 
-* Markdown: 
+https://github.com/Makopo/the-little-mongodb-book/releases/latest
 
-* PDF:
+## ソース(とMarkdown)の場所
 
-* Epub:
-
-* Mobi:
+https://github.com/Makopo/the-little-mongodb-book/blob/master/ja/mongodb.markdown
 
 ## 間違いを見つけたら
 
